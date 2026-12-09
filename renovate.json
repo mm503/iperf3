@@ -6,6 +6,8 @@
   "prHourlyLimit": 0,
   "prConcurrentLimit": 0,
   "branchConcurrentLimit": 0,
-  "dependencyDashboard": true,
-  "dependencyDashboardAutoclose": false
+  "dependencyDashboard": {
+    "enabled": true,
+    "autoclose": false
+  }
 }
